@@ -1,0 +1,10 @@
+{
+  "name": "Persona Color AI",
+  "description": "AI-powered personal color analysis tool. Upload a photo to discover your perfect color palette, makeup, and style recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
